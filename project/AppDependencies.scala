@@ -5,7 +5,7 @@ object AppDependencies {
 
   val playSuffix        = "-play-30"
 
-  val hmrcBootstrapVersion = "9.13.0"
+  val hmrcBootstrapVersion = "10.9.0"
   val scalamockVersion     = "7.3.2"
   val catsCoreVersion      = "2.13.0"
   val oraVersion           = "19.3.0.0"
